@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">OCN Antenas Antifurto</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Quem Somos</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-pagina">
+        <h2>Fale Conosco</h2>
+        <p>Preencha o formulário abaixo para solicitar uma consultoria técnica no seu estabelecimento ou tirar dúvidas sobre nossos prazos de entrega e instalação.</p>
+        
+        <form class="form-contato" action="#" method="POST">
+            <div class="form-group">
+                <label for="nome">Nome Completo / Empresa:</label>
+                <input type="text" id="nome" name="nome" required placeholder="Ex: João Silva - Supermercado">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">E-mail de Contato:</label>
+                <input type="email" id="email" name="email" required placeholder="seuemail@empresa.com">
+            </div>
+
+            <div class="form-group">
+                <label for="telefone">Telefone / WhatsApp:</label>
+                <input type="tel" id="telefone" name="telefone" required placeholder="(92) 99999-9999">
+            </div>
+
+            <div class="form-group">
+                <label for="mensagem">Detalhes do seu Projeto (Opcional):</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-nos a largura da sua porta de entrada ou o tipo de produto que comercializa..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 OCN Antenas Antifurto. Todos os direitos reservados.</p>
+    </footer>
+
+    <a href="https://wa.me/559291430381" class="whatsapp-fixo" target="_blank">
+        <span style="font-family: Arial, sans-serif; font-size: 24px;">W</span>
+    </a>
+
+</body>
+</html>
